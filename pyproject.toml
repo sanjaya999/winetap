@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "winetap"
+version = "0.1.0"
+description = "Monitor Wine/Proton processes - CPU and RAM"
+requires-python = ">=3.8"
+dependencies = [
+    "psutil",
+    "rich",
+]
+
+[project.scripts]
+winetap = "winetap.cli:main"
